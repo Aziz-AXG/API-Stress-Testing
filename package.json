@@ -1,0 +1,18 @@
+{
+  "name": "api-stress-testing",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "bun run stress-test.ts"
+  },
+  "dependencies": {
+    "autocannon": "^8.0.0",
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5"
+  },
+  "devDependencies": {
+    "@types/autocannon": "^7.12.5"
+  }
+}
